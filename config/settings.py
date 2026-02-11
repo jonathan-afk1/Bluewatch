@@ -1,0 +1,12 @@
+# config.py
+
+SECURITY_LOG_PATH = "logs/security.evtx"
+
+BRUTE_FORCE_THRESHOLD = 5
+TIME_WINDOW_MINUTES = 5
+
+MITRE_MAPPING = {
+    "BRUTE_FORCE": "T1110",
+    "POWERSHELL_ABUSE": "T1059.001",
+    "PRIV_ESC": "T1068"
+}
